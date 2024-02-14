@@ -1,18 +1,19 @@
-Feature Overview:
-The OpsUi application must support a Permissions view that allows supervisors to manage user permissions effectively. This feature is accessible through the Administrator > Permissions menu after a supervisor has logged into the application.
+Title: Manage Permissions and View Entitlements for a Subordinate User
 
-{
-  "_id": ObjectId("5f47a7b6e147b96d9ec953bf"),
-  "supervisorId": "supervisor123",
-  "applicationName": "HR Management System",
-  "action": {
-    "type": "Permission Updated",
-    "details": {
-      "permissionName": "View Salary Details",
-      "changedFrom": "Read-Only",
-      "changedTo": "Read-Write"
-    }
-  },
-  "userIdAffected": "employee456",
-  "timestamp": ISODate("2024-02-12T10:00:00Z")
-}
+As a Supervisor,
+I want to be able to view entitlements for a subordinate user and modify their permissions,
+So that I can manage their access efficiently and effectively.
+
+Acceptance Criteria:
+1. When the Supervisor selects a subordinate user from the list on the Permissions page:
+    a. The page updates to display the selected user's permissions grouped by applications.
+    b. The page also displays a list of entitlements for the selected user, similar to the data presented on the welcome page for the logged-in user.
+2. The Supervisor can add or remove permissions for the selected user by checking or unchecking their value.
+3. The Supervisor can select multiple permissions to modify.
+4. When the Supervisor selects the "Save" button:
+    a. A modal will appear listing the updates made.
+    b. The Supervisor can confirm or cancel their permissions update request.
+5. If the Supervisor selects "Confirm":
+    a. A loading icon will appear.
+    b. A success or failure message will appear upon completion of the update process.
+6. The Supervisor can only view entitlements for the selected user; no modifications to entitlements are allowed.
