@@ -17,3 +17,7 @@ Acceptance Criteria:
     a. A loading icon will appear.
     b. A success or failure message will appear upon completion of the update process.
 6. The Supervisor can only view entitlements for the selected user; no modifications to entitlements are allowed.
+
+
+Description:
+This feature enables Supervisors to manage permissions and view entitlements for a selected subordinate user. On the Permissions page, Supervisors can modify permissions by adding or removing them for the chosen user. A list of entitlements for the user is displayed for reference. Upon saving changes, a confirmation modal appears, followed by a success or failure message. 
