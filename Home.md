@@ -15,6 +15,46 @@ Acceptance Criteria:
     b. The Supervisor can confirm or cancel their permissions update request.
 5. If the Supervisor selects "Confirm":
     a. A loading icon will appear.
+
+
+
+
+[
+  {
+    "_id": ObjectId("..."),
+    "userID": "User ID 1",
+    "applicationPermissions": [
+      {
+        "application": {
+          "_id": ObjectId("..."),
+          "name": "Application 1",
+          "type": "Type A",
+          "description": "Description of Application 1",
+          "addedBy": "User A"
+        }
+      },
+      // More application permissions for User ID 1...
+    ]
+  },
+  {
+    "_id": ObjectId("..."),
+    "userID": "User ID 2",
+    "applicationPermissions": [
+      {
+        "application": {
+          "_id": ObjectId("..."),
+          "name": "Application 2",
+          "type": "Type B",
+          "description": "Description of Application 2",
+          "addedBy": "User B"
+        }
+      },
+      // More application permissions for User ID 2...
+    ]
+  },
+  // More permission documents...
+]
+
     b. A success or failure message will appear upon completion of the update process.
 6. The Supervisor can only view entitlements for the selected user; no modifications to entitlements are allowed.
 
