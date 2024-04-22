@@ -1,63 +1,20 @@
-Title: Manage Permissions and View Entitlements for a Subordinate User
-
-As a Supervisor,
-I want to be able to view entitlements for a subordinate user and modify their permissions,
-So that I can manage their access efficiently and effectively.
+User Story: Update Detail Screen Design for Threshold Data
+As an Ops UI Architect,
+I want to update the design of the details screen for threshold data,
+So that users can view all attributes, audit details, and see which controls are using specific thresholds efficiently.
 
 Acceptance Criteria:
-1. When the Supervisor selects a subordinate user from the list on the Permissions page:
-    a. The page updates to display the selected user's permissions grouped by applications.
-    b. The page also displays a list of entitlements for the selected user, similar to the data presented on the welcome page for the logged-in user.
-2. The Supervisor can add or remove permissions for the selected user by checking or unchecking their value.
-3. The Supervisor can select multiple permissions to modify.
-4. When the Supervisor selects the "Save" button:
-    a. A modal will appear listing the updates made.
-    b. The Supervisor can confirm or cancel their permissions update request.
-5. If the Supervisor selects "Confirm":
-    a. A loading icon will appear.
 
+The details screen displays all attributes of the threshold comprehensively.
+Audit details are accessible and clearly presented on the details screen.
+The screen shows which controls are utilizing the threshold, aiding in traceability and management.
+Users can query thresholds by scope, including the legal entity vehicle, enhancing searchability and relevance.
+The updated design is approved by the Ops UIS Architects.
+Tasks:
 
-
-
-[
-  {
-    "_id": ObjectId("..."),
-    "userID": "User ID 1",
-    "applicationPermissions": [
-      {
-        "application": {
-          "_id": ObjectId("..."),
-          "name": "Application 1",
-          "type": "Type A",
-          "description": "Description of Application 1",
-          "addedBy": "User A"
-        }
-      },
-      // More application permissions for User ID 1...
-    ]
-  },
-  {
-    "_id": ObjectId("..."),
-    "userID": "User ID 2",
-    "applicationPermissions": [
-      {
-        "application": {
-          "_id": ObjectId("..."),
-          "name": "Application 2",
-          "type": "Type B",
-          "description": "Description of Application 2",
-          "addedBy": "User B"
-        }
-      },
-      // More application permissions for User ID 2...
-    ]
-  },
-  // More permission documents...
-]
-
-    b. A success or failure message will appear upon completion of the update process.
-6. The Supervisor can only view entitlements for the selected user; no modifications to entitlements are allowed.
-
-
-Description:
-This feature enables Supervisors to manage permissions and view entitlements for a selected subordinate user. On the Permissions page, Supervisors can modify permissions by adding or removing them for the chosen user. A list of entitlements for the user is displayed for reference. Upon saving changes, a confirmation modal appears, followed by a success or failure message. 
+Conduct a requirements gathering session to ensure all necessary attributes and audit details are included.
+Redesign the details screen to incorporate all required information, including a section that lists controls associated with the threshold.
+Implement query functionality that allows filtering by scope and legal entity vehicle.
+Develop and refine wireframes for the redesigned details screen.
+Present the wireframes for feedback and obtain approval from the Ops UIS Architects.
+This user story focuses on the enhancements needed for the details screen, ensuring that it not only meets the functional requirements but also improves user interaction and efficiency. By clearly listing the attributes, audit details, and related controls, along with advanced query options, the screen will serve as a comprehensive tool for users to manage threshold data effectively.
