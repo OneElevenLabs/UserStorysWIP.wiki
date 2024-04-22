@@ -21,3 +21,25 @@ Sure, let's revise the user story to reflect that a Java Developer is responsibl
 - Revise the data model based on feedback and finalize for production.
 
 This version emphasizes the role of a Java Developer in the process, focusing on their responsibilities in integrating and implementing the data model with existing Java-based systems, ensuring a seamless and effective development process.
+
+
+sequenceDiagram
+    participant U as User
+    participant S as System
+
+    U->>S: Access the Legal Entity Management system
+    S->>U: Display pre-populated list of legal entities
+    U->>S: Select a legal entity
+    S->>U: Display details of the selected entity
+
+    alt If Type is Beartrap
+        U->>S: Enter Amount for Beartrap
+        S->>U: Verify Amount is valid
+    else If Type is Liquidity
+        U->>S: Enter Amount for Liquidity
+        S->>U: Verify Amount is valid
+    end
+
+    S->>U: Confirm and save updates
+    U->>S: Submit changes
+    S->>U: Display confirmation of updated details
