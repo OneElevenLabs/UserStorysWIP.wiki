@@ -18,3 +18,25 @@ Implement query functionality that allows filtering by scope and legal entity ve
 Develop and refine wireframes for the redesigned details screen.
 Present the wireframes for feedback and obtain approval from the Ops UIS Architects.
 This user story focuses on the enhancements needed for the details screen, ensuring that it not only meets the functional requirements but also improves user interaction and efficiency. By clearly listing the attributes, audit details, and related controls, along with advanced query options, the screen will serve as a comprehensive tool for users to manage threshold data effectively.
+
+
+Title: Implementation of New Threshold Roles
+
+As a system administrator,
+
+I want to be able to create and assign three new roles—THRESHOLD_MAKER, THRESHOLD_CHECKER, and THRESHOLD_VIEWER—in our system,
+
+So that users can have clearly defined permissions that align with their responsibilities regarding threshold management.
+
+Acceptance Criteria:
+
+Role Creation:
+The system should allow the creation of three distinct roles: THRESHOLD_MAKER, THRESHOLD_CHECKER, and THRESHOLD_VIEWER.
+Each role should have specific permissions and limitations which prevent them from performing functions outside their scope.
+Role Assignment:
+System administrators should be able to assign and reassign these roles to users through a user-friendly interface.
+Administrators can view a list of all users with their respective roles.
+Permissions for Each Role:
+THRESHOLD_MAKER: Can create and modify thresholds but cannot approve them.
+THRESHOLD_CHECKER: Can review and approve or reject thresholds created by the THRESHOLD_MAKER. Cannot create or modify thresholds.
+THRESHOLD_VIEWER: Can only view thresholds and related statistics; cannot create, modify, or approve thresholds.
