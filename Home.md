@@ -1,42 +1,22 @@
-User Story: Update Detail Screen Design for Threshold Data
-As an Ops UI Architect,
-I want to update the design of the details screen for threshold data,
-So that users can view all attributes, audit details, and see which controls are using specific thresholds efficiently.
+For the requirement to design a user interface that facilitates the addition of new thresholds while checking existing conditions, here’s a user story that outlines the needed functionality and design considerations:
 
-Acceptance Criteria:
+### User Story: Design Solution for Adding New Thresholds
+**As a** Threshold Maker,  
+**I want** to add new thresholds while being able to check for already existing vehicles and types,  
+**So that** I can ensure uniqueness and maintain consistency in data management.
 
-The details screen displays all attributes of the threshold comprehensively.
-Audit details are accessible and clearly presented on the details screen.
-The screen shows which controls are utilizing the threshold, aiding in traceability and management.
-Users can query thresholds by scope, including the legal entity vehicle, enhancing searchability and relevance.
-The updated design is approved by the Ops UIS Architects.
-Tasks:
+**Acceptance Criteria:**
+- The UI allows the addition of new thresholds efficiently.
+- While adding a new threshold, the system checks for existing vehicles and threshold types to prevent duplicates.
+- Each new threshold creation includes features for adding notes and maintaining an audit log, consistent with existing functionality.
+- The design and implementation are approved by the Ops UIS Architects.
 
-Conduct a requirements gathering session to ensure all necessary attributes and audit details are included.
-Redesign the details screen to incorporate all required information, including a section that lists controls associated with the threshold.
-Implement query functionality that allows filtering by scope and legal entity vehicle.
-Develop and refine wireframes for the redesigned details screen.
-Present the wireframes for feedback and obtain approval from the Ops UIS Architects.
-This user story focuses on the enhancements needed for the details screen, ensuring that it not only meets the functional requirements but also improves user interaction and efficiency. By clearly listing the attributes, audit details, and related controls, along with advanced query options, the screen will serve as a comprehensive tool for users to manage threshold data effectively.
+**Tasks:**
+- Design an input form or interface for adding new thresholds.
+- Implement validation checks to confirm if the vehicle and threshold type already exist before allowing a new entry.
+- Include fields and functionality for adding notes and an audit log in the new threshold creation process.
+- Develop wireframes and interactive prototypes for the new threshold addition interface.
+- Conduct usability testing with a sample of Threshold Makers to gather feedback and make necessary adjustments.
+- Present the final design to the Ops UIS Architects for approval.
 
-
-Title: Implementation of New Threshold Roles
-
-As a system administrator,
-
-I want to be able to create and assign three new roles—THRESHOLD_MAKER, THRESHOLD_CHECKER, and THRESHOLD_VIEWER—in our system,
-
-So that users can have clearly defined permissions that align with their responsibilities regarding threshold management.
-
-Acceptance Criteria:
-
-Role Creation:
-The system should allow the creation of three distinct roles: THRESHOLD_MAKER, THRESHOLD_CHECKER, and THRESHOLD_VIEWER.
-Each role should have specific permissions and limitations which prevent them from performing functions outside their scope.
-Role Assignment:
-System administrators should be able to assign and reassign these roles to users through a user-friendly interface.
-Administrators can view a list of all users with their respective roles.
-Permissions for Each Role:
-THRESHOLD_MAKER: Can create and modify thresholds but cannot approve them.
-THRESHOLD_CHECKER: Can review and approve or reject thresholds created by the THRESHOLD_MAKER. Cannot create or modify thresholds.
-THRESHOLD_VIEWER: Can only view thresholds and related statistics; cannot create, modify, or approve thresholds.
+This user story ensures that the design solution not only meets the functional requirements but also enhances user experience by simplifying the process of adding new thresholds and ensuring data integrity through validation checks. The consistency in features like notes and audit logs helps maintain familiarity and ease of use for users.
